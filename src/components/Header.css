@@ -4,34 +4,46 @@
   border-radius: 2px;
   border: 2px;
   border-color: black;
-  max-width: 1000px;
-  background-color: rgb(198, 198, 248);
+  max-width: 800px;
+  background: linear-gradient(to right, yellow, rgb(5, 255, 0));
 
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 30px;
 }
 
 .header__button-home {
-  font-size: 12px;
-  background-color: yellow;
+  font-size: 20px;
+  background-color: rgb(53, 97, 243);
+  padding: 5px;
+  color: white;
+  border-radius: 20%;
+  border: none;
 }
 
 .header__button-home:hover {
-  box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.486);
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.486);
   cursor: pointer;
 }
 
 .header__date {
-  font-size: 12px;
-  background-color: yellow;
+  font-size: 20px;
+  background-color: rgb(243, 53, 53);
+  padding: 5px;
+  color: white;
+  border-radius: 20%;
+  border: none;
 }
 
 .header__button-period {
-  font-size: 12px;
-  background-color: yellow;
+  font-size: 20px;
+  background-color: rgb(53, 97, 243);
+  padding: 5px;
+  color: white;
+  border-radius: 20%;
+  border: none;
 }
 
 .header__button-period:hover {

@@ -1,0 +1,30 @@
+.form {
+  margin: 10px 0px;
+  padding: 10px;
+  background-color: rgb(206, 206, 4);
+  display: flex;
+  flex-direction: column;
+  justify-content: baseline;
+  gap: 5px;
+  max-width: 200px;
+}
+
+.form__button:disabled {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  background-color: rgb(114, 114, 114);
+  max-width: 150px;
+  align-self: center;
+  padding: 2px;
+  margin: 0;
+}
+
+.form__button {
+  color: rgb(187, 255, 0);
+  text-decoration: none;
+  background-color: red;
+  max-width: 150px;
+  align-self: center;
+  padding: 2px;
+  margin: 0;
+}

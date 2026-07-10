@@ -6,7 +6,7 @@ function Header() {
       <header className="header">
         <button className="header__button-home">Home</button>
         <p className="header__date">01/01/2026</p>
-        <button className="header__button-period">Select period</button>
+        <button className="header__button-period">More</button>
       </header>
     </>
   );
