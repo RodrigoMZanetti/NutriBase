@@ -28,3 +28,14 @@
   padding: 2px;
   margin: 0;
 }
+
+.form__input {
+  padding: 5px;
+  margin: 0;
+}
+
+.form__radio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

@@ -1,39 +1,30 @@
-import { useState } from "react";
 import "./Measures.css";
 
-function Measures() {
-  const [form, setForm] = useState({
-    age: "",
-    height: "",
-    weight: "",
-    neck: "",
-    chest: "",
-    rightArm: "",
-    leftArm: "",
-    waist: "",
-    abdomen: "",
-    hip: "",
-    rightThigh: "",
-    leftThigh: "",
-    rightCalf: "",
-    leftCalf: "",
-  });
-
-  function handleChange(e) {
-    setForm({ ...form, [e.target.name]: e.target.value });
-    console.log(form);
-  }
-
-  function handleFormSubmit(e) {
-    e.preventDefault();
-    console.log("TESTE");
-  }
-
-  const isComplete = Object.values(form).every(Boolean);
-
+function Measures({ form, handleChange, handleFormSubmit, isComplete }) {
   return (
     <>
       <form action="" className="form" onSubmit={handleFormSubmit}>
+        <label className="form__radio">
+          <input
+            type="radio"
+            name="gender"
+            value="male"
+            checked={form.gender === "Male"}
+            onChange={handleChange}
+          />
+          Male
+        </label>
+
+        <label className="form__radio">
+          <input
+            type="radio"
+            name="gender"
+            value="female"
+            checked={form.gender === "Female"}
+            onChange={handleChange}
+          />
+          Female
+        </label>
         <input
           type="number"
           className="form__input"
@@ -42,7 +33,6 @@ function Measures() {
           value={form.age}
           onChange={handleChange}
         />
-
         <input
           type="number"
           className="form__input"
