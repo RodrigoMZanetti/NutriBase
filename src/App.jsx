@@ -30,7 +30,6 @@ function App() {
 
   function handleChange(e) {
     setForm({ ...form, [e.target.name]: e.target.value });
-    console.log(form);
   }
 
   function handleFormSubmit(e) {
@@ -44,14 +43,17 @@ function App() {
   return (
     <>
       <Header />
-      <div className="avaliation">
-        <Measures
-          form={form}
-          handleChange={handleChange}
-          handleFormSubmit={handleFormSubmit}
-          isComplete={isComplete}
-        />
-        <div className="graphic">
+      <div className="app">
+        <div className="measures">
+          <Measures
+            form={form}
+            handleChange={handleChange}
+            handleFormSubmit={handleFormSubmit}
+            isComplete={isComplete}
+          />
+        </div>
+
+        <div className="results">
           <Graphic calcule={calcule} />
           <Analysis />
         </div>

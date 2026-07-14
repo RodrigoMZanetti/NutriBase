@@ -1,12 +1,17 @@
 .form {
   margin: 10px 0px;
   padding: 10px;
-  background-color: rgb(206, 206, 4);
+
   display: flex;
   flex-direction: column;
-  justify-content: baseline;
+  justify-content: flex-start;
   gap: 5px;
-  max-width: 200px;
+  max-width: 100%;
+}
+
+.form__radio-group {
+  display: flex;
+  gap: 20px;
 }
 
 .form__button:disabled {
@@ -20,9 +25,9 @@
 }
 
 .form__button {
-  color: rgb(187, 255, 0);
+  color: rgb(20, 20, 20);
   text-decoration: none;
-  background-color: red;
+  background-color: rgb(68, 255, 0);
   max-width: 150px;
   align-self: center;
   padding: 2px;
@@ -32,10 +37,16 @@
 .form__input {
   padding: 5px;
   margin: 0;
+  background-color: rgba(104, 103, 103, 0.144);
 }
 
 .form__radio {
   display: flex;
   align-items: center;
   gap: 8px;
+  color: rgb(0, 0, 0);
+}
+
+.form__radio::checkmark {
+  color: black;
 }

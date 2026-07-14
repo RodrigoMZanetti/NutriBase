@@ -2,29 +2,31 @@ import "./Measures.css";
 
 function Measures({ form, handleChange, handleFormSubmit, isComplete }) {
   return (
-    <>
+    <div>
       <form action="" className="form" onSubmit={handleFormSubmit}>
-        <label className="form__radio">
-          <input
-            type="radio"
-            name="gender"
-            value="male"
-            checked={form.gender === "Male"}
-            onChange={handleChange}
-          />
-          Male
-        </label>
+        <div className="form__radio-group">
+          <label className="form__radio">
+            <input
+              type="radio"
+              name="gender"
+              value="Male"
+              checked={form.gender === "Male"}
+              onChange={handleChange}
+            />
+            Male
+          </label>
+          <label className="form__radio">
+            <input
+              type="radio"
+              name="gender"
+              value="Female"
+              checked={form.gender === "Female"}
+              onChange={handleChange}
+            />
+            Female
+          </label>
+        </div>
 
-        <label className="form__radio">
-          <input
-            type="radio"
-            name="gender"
-            value="female"
-            checked={form.gender === "Female"}
-            onChange={handleChange}
-          />
-          Female
-        </label>
         <input
           type="number"
           className="form__input"
@@ -141,7 +143,7 @@ function Measures({ form, handleChange, handleFormSubmit, isComplete }) {
           CALCULATE
         </button>
       </form>
-    </>
+    </div>
   );
 }
 
