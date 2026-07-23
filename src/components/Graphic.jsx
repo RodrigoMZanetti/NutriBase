@@ -23,12 +23,10 @@ function Graphic({ calcule }) {
               data={resultGraphic}
               nameKey="name"
               dataKey="value"
-              innerRadius={30}
-              outerRadius={90}
+              innerRadius={10}
+              outerRadius={40}
               labelLine={false}
-              label={({ name, percent }) =>
-                `${name}: ${(percent * 100).toFixed(1)}%`
-              }
+              label={({ percent }) => `${(percent * 100).toFixed(1)}%`}
             >
               {resultGraphic.map((item) => (
                 <Cell key={item.name} fill={item.color} />

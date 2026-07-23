@@ -1,17 +1,12 @@
 .form {
   margin: 10px 0px;
-  padding: 10px;
+  padding: 2px;
 
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   gap: 5px;
   max-width: 100%;
-}
-
-.form__radio-group {
-  display: flex;
-  gap: 20px;
 }
 
 .form__button:disabled {
@@ -35,16 +30,27 @@
 }
 
 .form__input {
-  padding: 5px;
+  padding: 2px;
   margin: 0;
   background-color: rgba(104, 103, 103, 0.144);
+  font-size: 12px;
+}
+
+.form__radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 2px;
 }
 
 .form__radio {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 2px;
   color: rgb(0, 0, 0);
+  font-size: 12px;
+  padding: 0px;
+  margin: 0px;
 }
 
 .form__radio::checkmark {

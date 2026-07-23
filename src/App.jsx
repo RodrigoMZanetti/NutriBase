@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Measures from "./components/Measures";
 import Graphic from "./components/Graphic";
 import Analysis from "./components/Analysis";
+import Ilustrations from "./components/Ilustrations";
 import { useState } from "react";
 
 import calculation from "./components/Calculation";
@@ -57,6 +58,9 @@ function App() {
           <Graphic calcule={calcule} />
           <Analysis />
         </div>
+      </div>
+      <div className="images">
+        <Ilustrations />
       </div>
     </>
   );

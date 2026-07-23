@@ -1,12 +1,12 @@
 .chart {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 5px;
-  max-width: 50%;
+  width: 100%;
 }
 
 .chart__image {
-  max-width: 100%;
+  width: 100%;
 }

@@ -12,6 +12,7 @@ function Measures({ form, handleChange, handleFormSubmit, isComplete }) {
               value="Male"
               checked={form.gender === "Male"}
               onChange={handleChange}
+              className="form__input-radio"
             />
             Male
           </label>
@@ -20,6 +21,7 @@ function Measures({ form, handleChange, handleFormSubmit, isComplete }) {
               type="radio"
               name="gender"
               value="Female"
+              className="form__input-radio"
               checked={form.gender === "Female"}
               onChange={handleChange}
             />
