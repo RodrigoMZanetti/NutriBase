@@ -1,0 +1,19 @@
+:root {
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --sage: #8a9a7b;
+  --sage-dark: #6b7a5c;
+  --sage-light: #e8ede4;
+  --text: #2f3630;
+  --text-muted: #6f7a72;
+
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}

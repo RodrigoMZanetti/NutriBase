@@ -1,0 +1,17 @@
+.header {
+  margin: 0 auto;
+  padding: 20px 16px;
+
+  background: var(--sage-light);
+  color: var(--text);
+}
+
+.greeting {
+  text-align: center;
+  text-decoration: none;
+  color: var(--text);
+  font-size: 2rem;
+}
+
+@media (min-width: 768px) {
+}
