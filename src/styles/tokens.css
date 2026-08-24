@@ -1,3 +1,9 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 :root {
   --bg: #faf9f6;
   --surface: #ffffff;
@@ -6,9 +12,16 @@
   --sage-light: #e8ede4;
   --text: #2f3630;
   --text-muted: #6f7a72;
+  --border: #dcded8;
 
   --radius: 16px;
   --radius-sm: 10px;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
 }
 
 body {

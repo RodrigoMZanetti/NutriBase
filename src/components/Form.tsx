@@ -1,6 +1,15 @@
 import styles from "./Form.module.css";
+import type { ChangeEvent, SubmitEvent } from "react";
+import type { Measurements } from "../types/measurements";
 
-function Form({ form, handleChange, handleFormSubmit, isComplete }) {
+interface Props {
+  form: Measurements;
+  handleChange: (e: ChangeEvent<HTMLInputElement>) => void;
+  handleFormSubmit: (e: SubmitEvent<HTMLFormElement>) => void;
+  isComplete: boolean;
+}
+
+function Form({ form, handleChange, handleFormSubmit, isComplete }: Props) {
   return (
     <form action="" className={styles.form} onSubmit={handleFormSubmit}>
       <div className={styles.radio_group}>
@@ -28,133 +37,203 @@ function Form({ form, handleChange, handleFormSubmit, isComplete }) {
         </label>
       </div>
 
-      <label htmlFor="age">Your age</label>
-      <input
-        type="number"
-        className={styles.input}
-        name="age"
-        value={form.age}
-        onChange={handleChange}
-      />
+      <div className={styles.field}>
+        <label htmlFor="age" className={styles.label}>
+          Your age
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          name="age"
+          value={form.age}
+          onChange={handleChange}
+          id="age"
+        />
+      </div>
 
-      <label htmlFor="height">Your height - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        name="height"
-        value={form.height}
-        onChange={handleChange}
-      />
+      <div className={styles.field}>
+        <label htmlFor="height" className={styles.label}>
+          Your height - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          name="height"
+          value={form.height}
+          onChange={handleChange}
+          id="height"
+        />
+      </div>
+      <div className={styles.field}>
+        <label htmlFor="weight" className={styles.label}>
+          Your weight - Kg
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="weight"
+          value={form.weight}
+          id="weight"
+        />
+      </div>
 
-      <label htmlFor="weight">Your weight - Kg</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="weight"
-        value={form.weight}
-      />
+      <div className={styles.field}>
+        <label htmlFor="neck" className={styles.label}>
+          Your neck - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          placeholder="Your neck (cm):"
+          onChange={handleChange}
+          name="neck"
+          value={form.neck}
+          id="neck"
+        />
+      </div>
 
-      <label htmlFor="neck">Your neck - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        placeholder="Your neck (cm):"
-        onChange={handleChange}
-        name="neck"
-        value={form.neck}
-      />
+      <div className={styles.field}>
+        <label htmlFor="chest" className={styles.label}>
+          Your chest - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="chest"
+          value={form.chest}
+          id="chest"
+        />
+      </div>
 
-      <label htmlFor="chest">Your chest - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="chest"
-        value={form.chest}
-      />
+      <div className={styles.field}>
+        <label htmlFor="rightArm" className={styles.label}>
+          Your right arm - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="rightArm"
+          value={form.rightArm}
+          id="rightArm"
+        />
+      </div>
 
-      <label htmlFor="rightArm">Your right arm - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="rightArm"
-        value={form.rightArm}
-      />
+      <div className={styles.field}>
+        <label htmlFor="leftArm" className={styles.label}>
+          Your left arm - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="leftArm"
+          value={form.leftArm}
+          id="leftArm"
+        />
+      </div>
 
-      <label htmlFor="leftArm">Your left arm - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="leftArm"
-        value={form.leftArm}
-      />
+      <div className={styles.field}>
+        <label htmlFor="waist" className={styles.label}>
+          Your waist - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="waist"
+          value={form.waist}
+          id="waist"
+        />
+      </div>
 
-      <label htmlFor="waist">Your waist - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="waist"
-        value={form.waist}
-      />
+      <div className={styles.field}>
+        <label htmlFor="abdomen" className={styles.label}>
+          Your abdomen - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="abdomen"
+          value={form.abdomen}
+          id="abdomen"
+        />
+      </div>
 
-      <label htmlFor="abdomen">Your abdomen - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="abdomen"
-        value={form.abdomen}
-      />
+      <div className={styles.field}>
+        <label htmlFor="hip" className={styles.label}>
+          Your hip - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="hip"
+          value={form.hip}
+          id="hip"
+        />
+      </div>
 
-      <label htmlFor="hip">Your hip - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="hip"
-        value={form.hip}
-      />
+      <div className={styles.field}>
+        <label htmlFor="rightThigh" className={styles.label}>
+          Your right thigh - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="rightThigh"
+          value={form.rightThigh}
+          id="rightThigh"
+        />
+      </div>
 
-      <label htmlFor="rightThigh">Your right thigh - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="rightThigh"
-        value={form.rightThigh}
-      />
+      <div className={styles.field}>
+        <label htmlFor="leftThigh" className={styles.label}>
+          Your left thigh - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="leftThigh"
+          value={form.leftThigh}
+          id="leftThigh"
+        />
+      </div>
 
-      <label htmlFor="leftThigh">Your left thigh - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="leftThigh"
-        value={form.leftThigh}
-      />
+      <div className={styles.field}>
+        <label htmlFor="rightCalf" className={styles.label}>
+          Your right calf - centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="rightCalf"
+          value={form.rightCalf}
+          id="rightCalf"
+        />
+      </div>
 
-      <label htmlFor="rightCalf">Your right calf - centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="rightCalf"
-        value={form.rightCalf}
-      />
+      <div className={styles.field}>
+        <label htmlFor="leftCalf" className={styles.label}>
+          Your left calf- centimeters
+        </label>
+        <input
+          type="number"
+          className={styles.input}
+          onChange={handleChange}
+          name="leftCalf"
+          value={form.leftCalf}
+          id="leftCalf"
+        />
+      </div>
 
-      <label htmlFor="leftCalf">Your left calf- centimeters</label>
-      <input
-        type="number"
-        className={styles.input}
-        onChange={handleChange}
-        name="leftCalf"
-        value={form.leftCalf}
-      />
-      <button type="submit" className="form__button" disabled={!isComplete}>
+      <button type="submit" className={styles.button} disabled={!isComplete}>
         CALCULATE
       </button>
     </form>
