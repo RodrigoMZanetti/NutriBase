@@ -53,7 +53,7 @@ function Form({ form, handleChange, handleFormSubmit, isComplete }: Props) {
 
       <Field
         name="weight"
-        label=" Your weight - Kg"
+        label="Your weight - Kg"
         value={form.weight}
         handleChange={handleChange}
       />

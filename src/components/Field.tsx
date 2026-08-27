@@ -1,5 +1,6 @@
 import styles from "./Field.module.css";
-import type { ChangeEvent } from "react";
+import { useState, type ChangeEvent } from "react";
+import fieldImage from "../utils/fieldImages";
 
 interface FieldProps {
   name: string;
@@ -9,11 +10,26 @@ interface FieldProps {
 }
 
 function Field({ name, label, value, handleChange }: FieldProps) {
+  const image = fieldImage[name];
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <div className={styles.field}>
-      <label htmlFor={name} className={styles.label}>
-        {label}
-      </label>
+      <div className={styles.labelRow}>
+        <label htmlFor={name} className={styles.label}>
+          {label}
+        </label>
+        {image && (
+          <button
+            type="button"
+            className={styles.info}
+            onClick={() => setIsOpen(!isOpen)}
+            aria-label={`How to measure ${label}`}
+          >
+            i
+          </button>
+        )}
+      </div>
       <input
         type="number"
         className={styles.input}
@@ -22,6 +38,9 @@ function Field({ name, label, value, handleChange }: FieldProps) {
         onChange={handleChange}
         id={name}
       />
+      {image && isOpen && (
+        <img src={image} alt={label} className={styles.image} />
+      )}
     </div>
   );
 }
