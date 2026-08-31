@@ -8,7 +8,7 @@ function Header({ name }: Prop) {
   return (
     <>
       <header className={styles.header}>
-        <p className={styles.greeting}>Hi, {name}</p>
+        <p className={styles.greeting}>{name}</p>
       </header>
     </>
   );

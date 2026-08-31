@@ -2,7 +2,7 @@ export type Measurements = {
   age: string;
   height: string;
   weight: string;
-  gender: string;
+  gender: "Male" | "Female" | null;
   neck: string;
   chest: string;
   rightArm: string;

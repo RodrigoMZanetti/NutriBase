@@ -6,13 +6,14 @@ import type { Measurements } from "./types/measurements";
 import type { ChangeEvent, SubmitEvent } from "react";
 import calculation from "./utils/calculation";
 import Result from "./components/Result";
+import Classification from "./components/Classification";
 
 function App() {
   const [form, setForm] = useState<Measurements>({
     age: "",
     height: "",
     weight: "",
-    gender: "",
+    gender: null,
     neck: "",
     chest: "",
     rightArm: "",
@@ -42,7 +43,7 @@ function App() {
   return (
     <>
       <BrowserRouter basename="/NutriBase">
-        <Header name={"Rodrigo"} />
+        <Header name={"Find out your body fat percentage"} />
         <Routes>
           <Route
             path="/"
@@ -55,6 +56,13 @@ function App() {
                   isComplete={isComplete}
                 />
                 <Result calcule={calcule} />
+
+                {form.gender && calcule && (
+                  <Classification
+                    gender={form.gender}
+                    bodyFatPercentage={calcule}
+                  />
+                )}
               </>
             }
           />
