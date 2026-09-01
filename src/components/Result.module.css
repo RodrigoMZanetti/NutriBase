@@ -39,3 +39,12 @@
   line-height: 1;
   color: var(--text);
 }
+
+.error {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #c05f52;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}

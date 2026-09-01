@@ -29,13 +29,31 @@ function App() {
 
   const [calcule, setCalcule] = useState<number | null>(null);
 
+  const [errorMessage, setErrorMessage] = useState<string>("");
+
   function handleChange(e: ChangeEvent<HTMLInputElement>) {
+    setErrorMessage("");
     setForm({ ...form, [e.target.name]: e.target.value });
+    setCalcule(null);
   }
 
   function handleFormSubmit(e: SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
-    const result = calculation(form);
+    if (Number(form.neck) >= Number(form.waist)) {
+      setErrorMessage("Waist must be larger than neck");
+      return;
+    }
+    if (form.gender === null) {
+      return;
+    }
+
+    const result = calculation({
+      neck: form.neck,
+      waist: form.waist,
+      hip: form.hip,
+      height: form.height,
+      gender: form.gender,
+    });
     setCalcule(result);
   }
 
@@ -55,7 +73,7 @@ function App() {
                   handleFormSubmit={handleFormSubmit}
                   isComplete={isComplete}
                 />
-                <Result calcule={calcule} />
+                <Result calcule={calcule} errorMessage={errorMessage} />
 
                 {form.gender && calcule && (
                   <Classification

@@ -2,10 +2,17 @@ import styles from "./Result.module.css";
 
 interface Calcule {
   calcule: number | null;
+  errorMessage: string | null;
 }
 
-function Result({ calcule }: Calcule) {
-  if (!calcule) {
+function Result({ calcule, errorMessage }: Calcule) {
+  if (errorMessage) {
+    return (
+      <div className={styles.result}>
+        <span className={styles.error}>{errorMessage}</span>
+      </div>
+    );
+  } else if (!calcule) {
     return (
       <div className={styles.waiting}>
         <p>Your result will be show here</p>

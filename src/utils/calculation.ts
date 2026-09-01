@@ -3,7 +3,7 @@ interface Calculation {
   waist: string;
   hip: string;
   height: string;
-  gender: null | "Male" | "Female";
+  gender: "Male" | "Female";
 }
 
 function calculation({
