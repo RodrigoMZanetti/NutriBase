@@ -1,14 +1,14 @@
 import styles from "./Header.module.css";
 
 interface Prop {
-  name: string;
+  title: string;
 }
 
-function Header({ name }: Prop) {
+function Header({ title }: Prop) {
   return (
     <>
       <header className={styles.header}>
-        <p className={styles.greeting}>{name}</p>
+        <p className={styles.greeting}>{title}</p>
       </header>
     </>
   );

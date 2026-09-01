@@ -8,7 +8,7 @@ interface Calcule {
 function Result({ calcule, errorMessage }: Calcule) {
   if (errorMessage) {
     return (
-      <div className={styles.result}>
+      <div className={styles.error_box}>
         <span className={styles.error}>{errorMessage}</span>
       </div>
     );

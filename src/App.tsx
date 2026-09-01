@@ -7,6 +7,7 @@ import type { ChangeEvent, SubmitEvent } from "react";
 import calculation from "./utils/calculation";
 import Result from "./components/Result";
 import Classification from "./components/Classification";
+import validateMeasurements from "./utils/validation";
 
 function App() {
   const [form, setForm] = useState<Measurements>({
@@ -39,8 +40,12 @@ function App() {
 
   function handleFormSubmit(e: SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (Number(form.neck) >= Number(form.waist)) {
-      setErrorMessage("Waist must be larger than neck");
+    const validationError = validateMeasurements({
+      neck: form.neck,
+      waist: form.waist,
+    });
+    if (validationError) {
+      setErrorMessage(validationError);
       return;
     }
     if (form.gender === null) {
@@ -61,7 +66,7 @@ function App() {
   return (
     <>
       <BrowserRouter basename="/NutriBase">
-        <Header name={"Find out your body fat percentage"} />
+        <Header title={"Find out your body fat percentage"} />
         <Routes>
           <Route
             path="/"

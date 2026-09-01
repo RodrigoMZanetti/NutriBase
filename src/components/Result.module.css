@@ -48,3 +48,10 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
+
+.error_box {
+  composes: result;
+
+  background: #f9ecea;
+  border-color: #c05f52;
+}
