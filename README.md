@@ -44,12 +44,7 @@ npm run deploy  # build and publish to GitHub Pages
 
 ## Project structure
 
-src/
-├── assets/ Measurement guide images
-├── components/ Header, Form, Field, Result, Classification
-├── styles/ Global design tokens
-├── types/ Domain types (Measurements, ClassificationRange)
-└── utils/ Pure logic: calculation, validation, image map
+<pre> ``` src/ ├── assets/ Measurement guide images ├── components/ Header, Form, Field, Result, Classification ├── styles/ Global design tokens ├── types/ Domain types (Measurements, ClassificationRange) └── utils/ Pure logic: calculation, validation, image map ``` </pre>
 
 ## Technical decisions
 
