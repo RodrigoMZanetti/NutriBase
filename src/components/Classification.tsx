@@ -9,7 +9,6 @@ interface ClassificationProps {
 function Classification({ gender, bodyFatPercentage }: ClassificationProps) {
   return (
     <div className={styles.wrapper}>
-      <p>You body fat is: {bodyFatPercentage}</p>
       {classifications[gender].map((classification) => {
         const isActive =
           bodyFatPercentage >= classification.min &&
